@@ -8,8 +8,6 @@ Desenvolvedor back-end Java em Blumenau, SC. Trabalho com Spring Boot, APIs REST
 
 **[Livros.javaPuro](https://github.com/chicao1125cap-lab/Livros.javaPuro)**: a mesma ideia sem framework, só com `HttpServer` e JDBC. Fiz para entender o que o Spring resolve por baixo dos panos.
 
-**[Sabores do Mundo](https://github.com/chicao1125cap-lab/Sabores-do-Mundo-Back-End)**: back-end de um site de receitas, em desenvolvimento, com PostgreSQL, migrações com Flyway e login por cookie.
-
 ## Tecnologias
 
 Java, Spring Boot, Spring Data JPA, PostgreSQL, MySQL, Docker, Git e Postman. Estudando React e AWS.
