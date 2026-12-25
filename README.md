@@ -10,7 +10,12 @@ Desenvolvedor back-end Java em Blumenau, SC. Trabalho com Spring Boot, APIs REST
 
 ## Tecnologias
 
-Java, Spring Boot, Spring Data JPA, PostgreSQL, MySQL, Docker, Git e Postman. Estudando React e AWS.
+- **Linguagens:** Java, SQL, JavaScript, HTML e CSS
+- **Back-end:** Spring Boot, Spring Security, JWT, Spring Data JPA, Hibernate, Bean Validation, Swagger/OpenAPI
+- **Banco de dados e cache:** PostgreSQL, MySQL, H2, Flyway, Redis
+- **Testes:** JUnit, MockMvc, Testcontainers
+- **Infraestrutura e ferramentas:** Docker, GitHub Actions, Railway, armazenamento S3, Maven, Git, Postman
+- **Estudando:** React e AWS
 
 Uso IA no fluxo de desenvolvimento, sempre revisando e testando o código.
 
